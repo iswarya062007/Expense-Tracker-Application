@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>My Expenses</h1>
+      <button id="logout" class="secondary">Logout</button>
+    </header>
+    <form id="form">
+      <input name="category" placeholder="Category (Food, Travel...)" required>
+      <input name="amount" type="number" min="0.01" step="0.01" placeholder="Amount" required>
+      <input name="note" placeholder="Note">
+      <button>Add</button>
+    </form>
+    <p id="msg"></p>
+    <h2>Total: Rs. <span id="total">0.00</span></h2>
+    <table>
+      <thead><tr><th>Date</th><th>Category</th><th>Amount</th><th>Note</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+  <script src="dashboard.js"></script>
+</body>
+</html>
